@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AQUORA student project: watching Pakistan's water from space with satellite images.">
+  <title>How It Works | AQUORA</title>
+  <!-- One shared CSS file keeps every page looking the same -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header: logo name and navigation menu (same on every page) -->
+  <header>
+    <div class="container header-row">
+      <a class="logo" href="index.html">AQ<span>UORA</span></a>
+      <nav>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="how-it-works.html" class="active">How It Works</a></li>
+        <li><a href="water-bodies.html">Water Bodies</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title"><div class="container">
+      <p class="kicker">HOW IT WORKS</p><h1>From a satellite photo to a clear message</h1><p>Four steps, with no magic hidden inside.</p>
+    </div></section>
+    <section class="container section">
+      <div class="steps">
+        <article><span>1</span><div><h3>Collect the image</h3><p>Choose a recent, cloud-free satellite image of a lake or dam and an older image of the same place.</p></div></article>
+        <article><span>2</span><div><h3>Mark the water</h3><p>Water absorbs near-infrared light strongly, so an index such as NDWI helps separate water from land.</p></div></article>
+        <article><span>3</span><div><h3>Compare the area</h3><p>Count the water pixels in both images. A smaller water area usually means a lower shoreline.</p></div></article>
+        <article><span>4</span><div><h3>Explain it simply</h3><p>Report the direction of change, the dates compared, and the limits — clouds and shadows can disturb a result.</p></div></article>
+      </div>
+      <img class="wide-image" src="images/steps.svg" alt="Four step diagram from satellite image to simple alert">
+      <p class="note">Important: surface area is not the same as exact water volume. Volume also needs depth or official gauge data.</p>
+    </section>
+  </main>
+
+  <!-- Footer: same on every page -->
+  <footer>
+    <div class="container footer-row">
+      <div><strong>AQUORA</strong><p>Watching Pakistan's water from space.</p></div>
+      <div><strong>Pages</strong><p><a href="about.html">About</a> · <a href="how-it-works.html">How It Works</a> · <a href="contact.html">Contact</a></p></div>
+      <div><strong>Project</strong><p>Applications of ICT<br>Institute of Space Technology</p></div>
+    </div>
+    <p class="copyright">© 2026 AQUORA student project. Diagrams are illustrative, not live satellite data.</p>
+  </footer>
+</body>
+</html>
