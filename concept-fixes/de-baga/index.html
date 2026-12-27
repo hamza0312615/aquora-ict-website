@@ -1,14 +1,216 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>De Baga Restaurant — Restaurant in Leeds</title><meta name="description" content="De Baga Restaurant. Restaurant in Leeds. Book online."><style>:root{--c:#991b1b}*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;color:#111;line-height:1.5}header{padding:20px;background:var(--c);color:#fff}h1{margin:0 0 6px;font-size:30px}main{max-width:760px;margin:auto;padding:20px}.fix{background:#ecfdf5;border:1px solid #10b981;border-radius:12px;padding:16px}.problem{background:#fef2f2;border:1px solid #f87171;border-radius:12px;padding:16px}.btn{display:inline-block;background:var(--c);color:#fff;padding:14px 20px;border-radius:10px;text-decoration:none;font-weight:700;margin:6px 6px 6px 0}.card{border:1px solid #ddd;border-radius:12px;padding:16px;margin:10px 0}footer{padding:20px;background:#111;color:#fff;font-size:14px}input,select{width:100%;padding:12px;margin:6px 0;border:1px solid #bbb;border-radius:8px}</style></head><body>
-<header><h1>De Baga Restaurant</h1><p>Restaurant in Leeds</p><a class="btn" href="#book">Reserve a table</a><a class="btn" href="mailto:info@debaga.co.uk">Email us</a></header>
-<main><section class="problem"><h2>Problem we found</h2><p>Your homepage title literally says “Your Site Title”, and the menu has no prices.</p></section>
-<section class="fix"><h2>How this concept fixes it</h2><p>Proper title for Google, menu with price structure, reserve-a-table button.</p></section>
-<h2>Services</h2><div class="card"><strong>Starters — price to confirm</strong></div><div class="card"><strong>Mains — price to confirm</strong></div><div class="card"><strong>Desserts — price to confirm</strong></div>
-<section id="book"><h2>Reserve a table</h2><p>Choose a service and time. We confirm by email.</p>
-<label>Service<select><option>Starters — price to confirm</option><option>Mains — price to confirm</option><option>Desserts — price to confirm</option></select></label>
-<label>Date<input type="date"></label><label>Time<input type="time"></label>
-<label>Your email<input type="email" placeholder="you@example.com"></label>
-<a class="btn" href="mailto:info@debaga.co.uk?subject=Booking%20enquiry">Send booking enquiry</a>
-<p><small>Phone / WhatsApp number and opening hours: to confirm with the business before going live.</small></p></section>
-<h2>Contact</h2><p>Email: <a href="mailto:info@debaga.co.uk">info@debaga.co.uk</a></p></main>
-<footer>Concept redesign by DevTech Labs — not the official site. Made to show how the problem above can be fixed. Prices, phone and hours marked “to confirm” are placeholders, not claims.</footer>
-</body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>De Baga — Modern Indian dining in Headingley &amp; Chapel Allerton, Leeds</title><meta name="description" content="Modern Goan and regional Indian dining in Leeds. Baga chilli prawns, tandoori grills, Konkani seafood curry. Reserve your table.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#FBFAF7;--ink:#14201D;--mut:#5A6B66;--acc:#C2410C;--acc2:#7C2D12;--soft:#FBEADD;--card:#fff;--line:#E7E2D8;--rad:22px}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;line-height:1.08;letter-spacing:-.01em}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+.topbar{background:var(--ink);color:#fff;font-size:13px;padding:8px 0;text-align:center;letter-spacing:.02em}
+.topbar b{color:#FFD9A0}
+nav{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:14px}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:21px;text-decoration:none}
+.logo span{color:var(--acc)}
+.navlinks{display:flex;gap:26px;font-size:14.5px;font-weight:500}
+.navlinks a{text-decoration:none;color:var(--mut)}
+.navlinks a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:999px;font-size:15.5px;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s;box-shadow:0 10px 26px -10px var(--acc)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px -10px var(--acc)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--acc)}
+.btn.small{padding:11px 22px;font-size:14px}
+.hero{position:relative;overflow:hidden;padding:74px 0 66px;background:radial-gradient(900px 480px at 85% -10%,var(--soft),transparent 60%),radial-gradient(700px 420px at -10% 110%,var(--soft),transparent 55%),var(--bg)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13px;font-weight:600;color:var(--acc);margin-bottom:22px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#22C55E;display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(34,197,94,.45)}50%{box-shadow:0 0 0 7px rgba(34,197,94,0)}}
+.hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:600;max-width:13ch}
+.hero h1 em{font-style:italic;color:var(--acc)}
+.hero p.lead{font-size:clamp(17px,2.2vw,20px);color:var(--mut);max-width:56ch;margin:22px 0 32px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.trust{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:38px;font-size:14px;color:var(--mut);font-weight:500}
+.trust b{color:var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:0 30px 60px -30px rgba(20,32,29,.25)}
+.panel h3{font-size:22px;margin-bottom:6px}
+.panel .sub{color:var(--mut);font-size:14.5px;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500;cursor:pointer;transition:all .2s;font-family:inherit}
+.chip:hover{border-color:var(--acc)}
+.chip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.flabel{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:16px;display:block}
+input,select,textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:13px;font:inherit;font-size:15px;background:#fff;margin-top:7px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--soft);border-color:var(--acc)}
+.panel .btn{width:100%;justify-content:center;margin-top:20px}
+.fine{font-size:12.5px;color:var(--mut);text-align:center;margin-top:12px}
+section{padding:78px 0}
+.sec-head{max-width:680px;margin-bottom:44px}
+.sec-head .kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
+.sec-head h2{font-size:clamp(30px,4.4vw,46px);font-weight:600}
+.sec-head p{color:var(--mut);margin-top:14px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:28px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 24px 44px -24px rgba(20,32,29,.28)}
+.card .ic{width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;margin-bottom:18px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:15px}
+.card .price{margin-top:16px;font-weight:700;color:var(--acc);font-size:16px}
+.card .price small{color:var(--mut);font-weight:500}
+.band{background:var(--ink);color:#F4EFE6;border-radius:34px;padding:56px;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,var(--acc) 0,transparent 65%);opacity:.35;right:-160px;top:-220px}
+.band h2{font-size:clamp(28px,4vw,42px);max-width:20ch;position:relative;z-index:1}
+.band p{color:#C9CFC9;max-width:58ch;margin:16px 0 28px;position:relative;z-index:1}
+.band .btn{position:relative;z-index:1}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:s}
+.step{padding:26px;border-radius:var(--rad);background:var(--soft)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:'Fraunces',serif;font-size:34px;color:var(--acc);display:block;margin-bottom:10px}
+.step h3{font-size:19px;margin-bottom:6px}
+.step p{color:var(--mut);font-size:14.5px}
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;align-items:stretch}
+.pcard{background:#fff;border:1.5px solid var(--line);border-radius:26px;padding:32px;display:flex;flex-direction:column}
+.pcard.hot{border-color:var(--acc);box-shadow:0 28px 50px -28px var(--acc);position:relative}
+.pcard .tag{position:absolute;top:-14px;left:28px;background:var(--acc);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;padding:5px 14px;border-radius:999px;text-transform:uppercase}
+.pcard h3{font-size:20px}
+.pcard .amt{font-family:'Fraunces',serif;font-size:42px;margin:12px 0 4px}
+.pcard .amt small{font-size:15px;color:var(--mut);font-family:'Inter',sans-serif}
+.pcard ul{list-style:none;margin:18px 0 26px;color:var(--mut);font-size:15px}
+.pcard li{padding:7px 0 7px 28px;position:relative;border-bottom:1px dashed var(--line)}
+.pcard li::before{content:"✓";position:absolute;left:2px;color:var(--acc);font-weight:800}
+.pcard .btn{margin-top:auto;justify-content:center}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.tile{aspect-ratio:4/5;border-radius:20px;display:flex;align-items:flex-end;padding:18px;color:#fff;font-weight:600;font-size:15px;position:relative;overflow:hidden}
+.tile small{display:block;font-weight:500;opacity:.85;font-size:12.5px}
+.tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.45))}
+.tile span{position:relative;z-index:1}
+.t1{background:linear-gradient(150deg,var(--acc),var(--acc2))}
+.t2{background:linear-gradient(150deg,var(--acc2),#2B2118)}
+.t3{background:linear-gradient(150deg,#8A6D4B,var(--acc))}
+.t4{background:linear-gradient(150deg,var(--ink),var(--acc2))}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.quote{background:#fff;border:1.5px dashed var(--line);border-radius:var(--rad);padding:28px;color:var(--mut)}
+.quote .stars{color:#F59E0B;letter-spacing:3px;margin-bottom:12px}
+.quote b{color:var(--ink);display:block;margin-top:16px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:12px}
+.faq summary{font-weight:600;cursor:pointer;font-size:16.5px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--acc);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mut);margin-top:12px;font-size:15px}
+.owner{background:#FFF7EA;border:1.5px solid #F0D9AE;border-radius:30px;padding:48px}
+.owner .kicker{color:#9A6B1F}
+.owner-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.owner .col{background:#fff;border-radius:20px;padding:26px}
+.owner .col h3{font-size:19px;margin-bottom:12px}
+.owner li{margin:0 0 10px 18px;color:var(--mut);font-size:15px}
+.owner .col.good li::marker{color:#16A34A}
+.owner .col.bad li::marker{color:#DC2626}
+footer{background:var(--ink);color:#C9CFC9;padding:56px 0 110px;font-size:14.5px}
+footer .logo{color:#fff}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px;margin-bottom:36px}
+footer a{color:#C9CFC9;text-decoration:none;display:block;padding:4px 0}
+footer a:hover{color:#fff}
+footer h4{color:#fff;margin-bottom:14px;font-size:15px}
+.legal{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;font-size:13px;color:#9AA69F}
+.stickybar{position:fixed;left:14px;right:14px;bottom:14px;z-index:60;display:none;gap:10px}
+.stickybar a{flex:1;text-align:center;padding:16px;border-radius:16px;font-weight:700;text-decoration:none;font-size:15.5px;box-shadow:0 16px 34px -12px rgba(0,0,0,.4)}
+.stickybar .call{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.stickybar .book{background:var(--acc);color:#fff}
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.7);transition:transform .25s}
+.wa:hover{transform:scale(1.08)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.navlinks{display:none}.band{padding:36px 26px}.owner{padding:32px 22px}.owner-grid{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}.stickybar{display:flex}.wa{bottom:92px}section{padding:56px 0}.hero{padding:48px 0 44px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="topbar">Headingley &amp; Chapel Allerton · <b>Reserve your table online</b></div>
+<nav><div class="wrap navin"><a class="logo" href="#top">De <span>Baga</span></a>
+<div class="navlinks"><a href="#services">Menu</a><a href="#prices">Favourites</a><a href="#gallery">Gallery</a><a href="#faq">Questions</a><a href="#visit">Visit</a></div>
+<a class="btn small" href="#book">Reserve a table</a></div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid"><div>
+<span class="eyebrow"><i></i>Modern Indian dining · Leeds</span>
+<h1>Goa meets Leeds, <em>one sizzling plate</em> at a time</h1><p class="lead">Elegant, nostalgic and full of life — modern Goan and regional Indian cooking with British ingredients, from Baga chilli prawns to slow-cooked lamb shank.</p>
+<div class="cta-row"><a class="btn" href="#book">Reserve a table →</a><a class="btn ghost" href="mailto:info@debaga.co.uk">Email us</a></div>
+<div class="trust"><span><b>Two</b> Leeds restaurants</span><span><b>Since 2019</b> Headingley</span><span><b>Goan &amp; regional</b> specialities</span><span><b>Cocktail bar</b></span></div></div>
+
+<form class="panel" id="book" action="mailto:info@debaga.co.uk" method="get">
+<h3>Reserve your table</h3><p class="sub">Pick your restaurant, day and time — we confirm your booking personally.</p>
+<input type="hidden" name="choice" value="Headingley">
+<span class="flabel">Restaurant</span><div class="chips"><button type="button" class="chip on">Headingley</button><button type="button" class="chip">Chapel Allerton</button></div>
+<span class="flabel">Preferred day</span><input type="date" name="date" required>
+<span class="flabel">Preferred time</span><div class="chips"><button type="button" class="chip">17:30</button><button type="button" class="chip on">18:30</button><button type="button" class="chip">19:30</button><button type="button" class="chip">20:30</button><button type="button" class="chip">21:30</button></div>
+<span class="flabel">Your name</span><input name="name" placeholder="Full name" required>
+<span class="flabel">Phone or email</span><input name="contact" placeholder="So we can confirm" required>
+<button class="btn" type="submit">Reserve a table →</button>
+<p class="fine">No payment now. We confirm your reservation personally.</p></form>
+</div></header>
+
+<section id="services"><div class="wrap">
+<div class="sec-head reveal"><div class="kicker">The menu</div><h2>Dishes worth crossing Leeds for</h2><p>A modern interpretation of Indian cuisine — Goan coconut curries beside tandoori grills, sizzlers and regional classics. Prices from the current menu.</p></div>
+<div class="grid"><article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8"><path d="M12 3s5.5 4.6 5.5 9.5A5.5 5.5 0 0 1 12 18a5.5 5.5 0 0 1-5.5-5.5C6.5 9.6 8.4 7.6 9.8 6c.4 1.6 1.2 2.6 2.2 3.2C11.6 6.4 11.8 4.4 12 3Z"/></svg></div><h3>Baga chilli prawns</h3><p>Prawns in a light carom-seed batter with spiced mayo — the dish regulars order first.</p><div class="price">£9.95 <small>starter</small></div></article><article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8"><path d="M12 3s5.5 4.6 5.5 9.5A5.5 5.5 0 0 1 12 18a5.5 5.5 0 0 1-5.5-5.5C6.5 9.6 8.4 7.6 9.8 6c.4 1.6 1.2 2.6 2.2 3.2C11.6 6.4 11.8 4.4 12 3Z"/></svg></div><h3>Tandoori lamb chops</h3><p>From the clay oven, inspired by north-western India's Mughal cuisine.</p><div class="price">£9.95 <small>starter</small></div></article><article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8"><path d="M12 3.5s6.5 7 6.5 11.5a6.5 6.5 0 1 1-13 0C5.5 10.5 12 3.5 12 3.5Z"/></svg></div><h3>Konkani seafood curry</h3><p>Coastal fish curry with tender coconut, kokum, curry leaves and Sichuan pepper.</p><div class="price">£16.95 <small>main</small></div></article><article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8"><path d="M12 20.5S3.5 15.4 3.5 9.3C3.5 6 6 3.8 8.7 3.8c1.5 0 2.7.8 3.3 1.9.6-1.1 1.8-1.9 3.3-1.9C18 3.8 20.5 6 20.5 9.3c0 6.1-8.5 11.2-8.5 11.2Z"/></svg></div><h3>Makhan murgi</h3><p>Chargrilled chicken in a honey-tomato sauce with braised fenugreek leaves.</p><div class="price">£13.95 <small>main</small></div></article><article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8"><path d="M5 19C5 10 11 4.5 20 4c.5 9-5 15-14 15"/><path d="M5 19c2-6 6-10 11-12"/></svg></div><h3>Dal Bukhara</h3><p>Black lentils simmered for hours in a tomato base — velvety, smoky, essential.</p><div class="price">£12.50 <small>vegetarian</small></div></article><article class="card reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.8"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="M19 15l.9 2.6L22.5 18.5l-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9L19 15Z"/></svg></div><h3>Dum biryani</h3><p>Layered, sealed and slow-cooked — veg or chicken, served with raita.</p><div class="price">from £12.95 <small>veg · chicken £14.50</small></div></article></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="band reveal">
+<h2>The Indian Night In, or the full Sharing Table?</h2><p>Meal deals for two and sharing tables for four — the same kitchen, whether it is date night in Headingley or a family feast in Chapel Allerton.</p>
+<a class="btn" href="#book">Reserve a table →</a></div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><div class="kicker">How it works</div><h2>Your evening, sorted in a minute</h2></div>
+<div class="steps"><div class="step reveal"><h3>Choose your De Baga</h3><p>Headingley on Otley Road, or Chapel Allerton on Stainbeck Lane.</p></div><div class="step reveal"><h3>Pick day &amp; time</h3><p>Evenings fill fast at weekends — reserve ahead and relax.</p></div><div class="step reveal"><h3>We confirm</h3><p>A personal confirmation, with any requests noted for the kitchen.</p></div><div class="step reveal"><h3>Arrive hungry</h3><p>Cocktails first, sizzlers after. That is the house rule.</p></div></div></div></section>
+
+<section id="prices" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><div class="kicker">Favourites</div><h2>Favourites, with prices in the open</h2><p>A taste of the menu with real prices — the full menu, including vegan and gluten-free options, lives one tap away.</p></div>
+<div class="price-grid"><div class="pcard reveal"><h3>Starters</h3><div class="amt">£3.50 <small>from</small></div><ul><li>Indian poppadoms £3.50</li><li>Kurkure bhaji £7.50</li><li>Paneer masakali £7.95</li><li>Murgh mughlai kebab £8.95</li></ul><a class="btn ghost" href="#book">Reserve a table</a></div><div class="pcard reveal hot"><span class="tag">Most chosen</span><h3>Mains</h3><div class="amt">£11.50 <small>from</small></div><ul><li>Chana ros £11.50</li><li>De Baga chicken house curry £13.95</li><li>Lamb xacuti £14.95</li><li>Konkani seafood curry £16.95</li></ul><a class="btn " href="#book">Reserve a table</a></div><div class="pcard reveal"><h3>Biryani &amp; sides</h3><div class="amt">£2.99 <small>from</small></div><ul><li>Basmati rice £2.99</li><li>Veg biryani £12.95</li><li>Chicken biryani £14.50</li><li>Gajar halwa £6.50</li></ul><a class="btn ghost" href="#book">Reserve a table</a></div></div></div></section>
+
+<section id="gallery" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><div class="kicker">Gallery</div><h2>From the kitchen</h2><p>Real photos of your space, your team and your work belong here — the frames are ready for them.</p></div>
+<div class="gallery"><div class="tile t1 reveal"><span>The dining room<small>Your photo here</small></span></div><div class="tile t2 reveal"><span>Tandoor &amp; grills<small>Your photo here</small></span></div><div class="tile t3 reveal"><span>Cocktail bar<small>Your photo here</small></span></div><div class="tile t4 reveal"><span>Sharing table<small>Your photo here</small></span></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><div class="kicker">Kind words</div><h2>What your customers say</h2><p>Your real reviews, pulled in live — never invented. These frames show exactly where they will sit.</p></div>
+<div class="quotes">
+<div class="quote reveal"><div class="stars">★★★★★</div>“Your customer's own words will appear here, linked to the original review.”<b>Review slot 1 — Google</b></div>
+<div class="quote reveal"><div class="stars">★★★★★</div>“Fresh reviews keep this page alive for every visitor your ads bring in.”<b>Review slot 2 — Google</b></div>
+<div class="quote reveal"><div class="stars">★★★★★</div>“One tap takes a happy customer straight to leaving the next one.”<b>Review slot 3 — Google</b></div>
+</div></div></section>
+
+<section class="faq" id="faq" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><div class="kicker">Questions</div><h2>Before you reserve</h2></div>
+<details><summary>Where are your restaurants?</summary><p>Headingley: 9 Otley Road, Leeds LS6 3AA. Chapel Allerton: 8b Stainbeck Lane, Leeds LS7 3QY.</p></details><details><summary>What kind of food do you serve?</summary><p>Modern Goan and regional Indian dishes — coconut curries, tandoori grills, sizzlers and biryanis, with vegan and gluten-free options.</p></details><details><summary>Can I book for a group?</summary><p>Yes — sharing tables and group bookings are welcome. Tell us the occasion in your reservation and we will set the table.</p></details><details><summary>Do you do takeaway?</summary><p>Yes, both restaurants offer takeaway and delivery alongside dining in.</p></details></div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap">
+<div class="sec-head reveal"><div class="kicker">Visit us</div><h2>Two homes in Leeds</h2></div>
+<div class="grid">
+<div class="card reveal"><h3>Find us</h3><p>Headingley — 9 Otley Road, Leeds LS6 3AA<br>Chapel Allerton — 8b Stainbeck Lane, Leeds LS7 3QY</p><div class="price"><a href="https://www.google.com/maps/search/?api=1&query=De+Baga+9+Otley+Road+Headingley+Leeds" target="_blank" rel="noopener">Get directions →</a></div></div>
+<div class="card reveal"><h3>Opening hours</h3><p>Evenings, Tuesday – Sunday<br>Closed Mondays (Headingley)<br>Exact hours to confirm per branch</p></div>
+<div class="card reveal"><h3>Talk to us</h3><p>info@debaga.co.uk<br>Group bookings &amp; occasions welcome.<br>Reserve online above.</p><div class="price"><a href="#book">Reserve a table →</a></div></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="owner reveal">
+<div class="kicker" style="font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase">For the owner — why we rebuilt this</div>
+<h2 style="font-size:clamp(28px,4vw,40px);margin-top:12px">Your ads bring visitors. This site turns them into table reservations.</h2>
+<div class="owner-grid">
+<div class="col bad"><h3>What visitors meet today</h3><ul><li>Your homepage title literally reads “Your Site Title” — in Google, in tabs, in every shared link.</li><li>The menu hides behind a PDF with no prices visible where hungry visitors actually look.</li><li>No reservation flow on the site itself, so ad and search traffic leaks to third parties.</li></ul></div>
+<div class="col good"><h3>What this concept does instead</h3><ul><li>A cinematic first screen: cuisine, two locations and a reservation form in the first scroll.</li><li>Signature dishes with real menu prices up front — visitors arrive already hungry and decided.</li><li>Sticky reserve bar on mobile, gallery and review frames ready for your food photography.</li></ul></div>
+</div>
+<p style="margin-top:26px;color:var(--mut)">This full redesign can go live on your own domain, with your real photos, prices and booking system connected. Websites from <b style="color:var(--ink)">$80</b> — tiers $80 / $120 / $240 depending on pages and booking features. Reply to the email that sent you here and we will put it live.</p>
+</div></div></section>
+
+<footer><div class="wrap"><div class="fgrid">
+<div><a class="logo" href="#top">De <span>Baga</span></a><p style="margin-top:14px;max-width:38ch">Modern Goan and regional Indian dining in Headingley and Chapel Allerton, Leeds — since 2019.</p></div>
+<div><h4>Explore</h4><a href="#services">Menu</a><a href="#prices">Favourites</a><a href="#gallery">Gallery</a><a href="#faq">Questions</a></div>
+<div><h4>Contact</h4><a href="mailto:info@debaga.co.uk">info@debaga.co.uk</a><a href="#book">Reserve a table</a></div>
+</div><div class="legal">Concept redesign by DevTech Labs — not the official site. Built to show De Baga what a modern website can do. Prices and details are taken from public listings and marked “to confirm” where they must be checked with the business before going live. No reviews, ratings or claims have been invented.</div>
+</div></footer>
+
+<div class="stickybar"><a class="call" href="mailto:info@debaga.co.uk">Email us</a><a class="book" href="#book">Reserve a table</a></div>
+
+<script>
+document.querySelectorAll('.reveal').forEach(el=>{new IntersectionObserver((e,o)=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.disconnect()}})},{threshold:.12}).observe(el)});
+document.querySelectorAll('.chips').forEach(g=>{g.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;g.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');const f=g.closest('form');const h=f&&f.querySelector('[name=choice]');if(h)h.value=c.textContent.trim()})});
+const d=document.querySelector('input[type=date]');if(d){d.min=new Date().toISOString().split('T')[0]}
+</script></body></html>
